@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link type="text/css" rel="stylesheet" href="style.css"/>
+    <link rel="icon" type="image/png" href="img/icon.png"> 
+    <title>StarsBuck Kopi │ Home Page</title>
+</head>
+<body>
+  <div class="body">
+    <header id="image/png">
+        <div>
+            <img src="img/logo.png" alt="logo">
+        </div>
+        <div>
+            <ul>
+                <li><a href="#top">HOME</li>
+                <li><a href="#about">ABOUT US</li>
+                <li><a href="#menu">MENU</li>
+                <li><a href="#feedback">FEEDBACK</li>
+                <li><a href="#footer">CONTACT US </a></li>
+             </ul>
+        </div>
+    </header>
+        <div class="sec1">
+            <div>
+                <H1>
+                    <b>STARS
+                    BUCK
+                    KOPI</b>
+                </H1>
+                <h3>RICH AND CLASSY</h3>
+            </div>
+            <div>
+                <img src="img/cupp.png" alt="cup">
+        </div>
+    </div>
+  </div>
+  <div id="about">
+    <div >
+        <H1>ABOUT STARS BUCK! </H1>
+             <h4>
+                  <i> Welcome sa STARSBUCK KOPI — kung saan nagtatagpo ang international coffee vibes at ang tunay na lasa ng Pinoy kopi!<br>
+                Inspired (pero hindi ginagaya, promise) by that famous coffee brand you totally know, STARSBUCK KOPI is a parody brand na<br> may halong humor, caffeine, at good vibes. Dito, hindi mo kailangang gumastos ng mahal para magmukhang sosyal<br> kasi sa amin, sarcasm at kape lang, sapat na!<br>
+                 Each cup is brewed with <b>love, laughter, at konting rebel energy</b> perfect for mga coffee lovers na gusto ng kakaibang timpla.<br> Sa STARSBUCK KOPI, we’re not just serving coffee… we’re serving fun, kwento, at kabaliwan in every sip! <br><br>
+                The first STARS BUCK began as an experiment in a tiny rooftop studio where the city’s hum met the quiet of the night.<br> Our founder — half-barista, half-stargazer — would work until dawn, scribbling product ideas in a battered notebook. One evening, after a failed pitch and a sky full of falling satellites, she brewed a batch of beans she’d rescued from a closing market stall.<br> The aroma filled the rooftop and pulled over a neighbor who confessed he’d been chasing a lost dream for years. They swapped stories and sips until sunrise.
+                Inspired by that serendipitous connection and the way the drink seemed to make the impossible feel possible, they created a recipe and a brand that pairs bold flavor with small, bright moments.<br> They named it STARS BUCK — a reminder that a little luck, a bold shot, and a sky full of stories can fuel something beautiful. The first sale? A paper cup, handed over a rusted rail, beneath the glow of morning light.<br></i>
+            </h4>
+    </div>
+  </div>
+<div id="menu">
+    <section class="menu-section">
+  <h2 class="menu-title">OUR SIGNATURE MENU</h2>
+
+  <div class="slider-container">
+    <div class="slider">
+
+      <div class="card coffee">
+        <img src="img/cofee1.png" alt="Coffee" />
+        <h3>CLASSIC MOCHA SUPREME</h3>
+         <div class="menu-item" data-name="Iced Latte" data-price="120"></div>      
+        <p>Freshly brewed espresso poured over ice and creamy milk.</p>
+        <span class="price">₱120</span>
+      </div>
+
+      <div class="card donut">
+        <img src="img/coffee2.png" alt="Donut" />
+        <h3>FROSTY CHOCO BLEND</h3>
+        <p>Icy, chocolatey, and creamy — your ultimate cold brew fix.</p>
+        <span class="price">₱65</span>
+      </div>
+
+      <div class="card frappe">
+        <img src="img/coffee3.png" alt="Frappe" />
+        <h3>CHOCOLATE FRAPPE</h3>
+        <p>Rich chocolate blend topped with whipped cream and drizzle.</p>
+        <span class="price">₱150</span>
+      </div>
+
+      <div class="card sandwich">
+        <img src="img/cold coffee.png" alt="Sandwich" />
+        <h3>COLD BREW FUSION</h3>
+        <p>Deep, dark coffee swirled with silky milk for that perfect visual and flavor blend.</p>
+        <span class="price">₱110</span>
+      </div>
+    </div>
+  </div>
+</section>
+</div>
+
+
+<section id="feedback" class="feedback">
+  <h2>💬 Share Your Feedback</h2>
+  <p>We’d love to hear from you!</p>
+
+  <form id="feedbackForm">
+    <input type="text" id="fbName" placeholder="Your Name" required>
+    <textarea id="fbMessage" placeholder="Your Feedback" required></textarea>
+    <button type="submit">Submit Feedback</button>
+  </form>
+
+  <div id="feedbackList"></div>
+</section>
+
+<div id="footer">
+    <footer>
+        <h1>CONTACT US</h1>
+        <div>
+          <div>
+            <p><i>StarsBuck@gmail.com</i></p>
+          </div>
+            <ul>
+              <li>Facebook!</li>
+              <li>Instagram!</li>
+              <li>TikTok!</li>
+            </ul>
+        </div>
+    </footer>
+</div>
+
+
+
+
+<script>
+const feedbackForm = document.getElementById("feedbackForm");
+const feedbackList = document.getElementById("feedbackList");
+
+feedbackForm.addEventListener("submit", function(e) {
+  e.preventDefault();
+
+  const name = document.getElementById("fbName").value;
+  const msg = document.getElementById("fbMessage").value;
+
+  const feedbackItem = document.createElement("div");
+  feedbackItem.classList.add("feedback-item");
+  feedbackItem.innerHTML = `<strong>${name}</strong><br>${msg}`;
+
+  feedbackList.appendChild(feedbackItem);
+
+  feedbackForm.reset();
+});
+
+</script>
+</body>
+</html>
